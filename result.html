@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interview Result</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-logo">AI Interviewer</div>
+</nav>
+
+<section class="result-container">
+
+    <!-- LEFT PANEL -->
+    <div class="left-panel">
+
+        <div class="card score-card">
+            <h2>Your Score</h2>
+            <h1 id="score">85%</h1>
+            <p id="rating">Excellent 🎉</p>
+        </div>
+
+        <div class="card decision-card">
+            <h3>Hiring Decision</h3>
+            <p id="decision">✅ Selected</p>
+            <p id="role">Frontend Developer</p>
+        </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="right-panel">
+
+        <div class="card">
+            <h3>Performance Breakdown</h3>
+
+            <div class="progress-item">
+                <span>Technical</span>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="techBar"></div>
+                </div>
+            </div>
+
+            <div class="progress-item">
+                <span>Communication</span>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="commBar"></div>
+                </div>
+            </div>
+
+            <div class="progress-item">
+                <span>Problem Solving</span>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="problemBar"></div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SUMMARY + FEEDBACK -->
+<section class="bottom-section">
+
+    <div class="card summary-card">
+        <h3>AI Evaluation Summary</h3>
+        <p id="summary"></p>
+    </div>
+
+    <div class="card feedback-card">
+        <h3>Your Feedback</h3>
+        <textarea placeholder="Share your experience..."></textarea>
+        <button class="start-btn">Submit</button>
+    </div>
+
+</section>
+
+<script src="js/result.js"></script>
+
+</body>
+</html>

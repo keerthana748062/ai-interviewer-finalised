@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Interview</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- 🔴 HEADER -->
+<div class="interview-header">
+  <h2>AI Interview</h2>
+</div>
+
+<div class="main-container">
+
+  <!-- 🎥 VIDEO SIDE (MAIN FOCUS) -->
+  <div class="video-section">
+
+    <video id="avatarVideo" muted loop>
+      <source src="assets/avatar.mp4" type="video/mp4">
+    </video>
+
+    <p id="avatarStatus">AI is ready</p>
+
+  </div>
+
+  <!-- 🧠 INTERACTION SIDE -->
+  <div class="interaction-panel">
+
+    <!-- ❓ QUESTION -->
+    <div class="question-card">
+      <p id="questionText">Loading question...</p>
+    </div>
+
+    <!-- 📝 ANSWER -->
+    <div class="answer-card">
+      <p id="liveAnswer">Your answer will appear here...</p>
+    </div>
+
+    <!-- 🎤 CONTROLS -->
+    <div class="controls">
+      <button id="micBtn">🎤 Start Speaking</button>
+      <button id="nextBtn">Next</button>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="js/interview.js"></script>
+
+</body>
+</html>
